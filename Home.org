@@ -1,0 +1,1 @@
+Welcome to the TestWiki wiki! For test purposes we will be using the =org-mode= format.
